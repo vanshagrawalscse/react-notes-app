@@ -1,12 +1,26 @@
-# React + Vite
+# React Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple notes application built with React and Tailwind CSS. I created this minimal project to practice state management using the `useState` hook and to handle form submissions in React.
 
-Currently, two official plugins are available:
+## What it does
+- Users can add a note by providing a title and details.
+- Notes are saved in an array in the component's state and displayed on the screen.
+- Users can delete individual notes from the list.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- React.js
+- Tailwind CSS
+- Vite
 
-## Expanding the ESLint configuration
+## Running the project locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+To run this project on your local machine, follow these steps:
+
+1. Clone the repository:
+   `git clone https://github.com/vanshagrawalscse/react-notes-app.git`
+2. Navigate into the project directory:
+   `cd react-notes-app`
+3. Install the dependencies:
+   `npm install`
+4. Start the development server:
+   `npm run dev`
