@@ -72,20 +72,27 @@ setTask(copyTask);
 
      <div className="flex flex-wrap items-start justify-start gap-5 mt-5 h-[90% ] overflow-auto">
 
-      {task.map(function(elem,idx){
-        return <div  key={idx} className=' flex flex-col items-start justify-between bg-[url("https://tse2.mm.bing.net/th/id/OIP.EuTBj6LIMN_frWyIVzb1-QHaHa?pid=Api&P=0&h=180")] text-black py-9 px-8 h-52 w-40 relative rounded-xl object-cover bg-center overflow-hidden bg-no-repeat '>
+      {task.map(function(elem, idx) {
+        return (
+          <div key={idx} className='flex flex-col justify-between bg-[url("https://tse2.mm.bing.net/th/id/OIP.EuTBj6LIMN_frWyIVzb1-QHaHa?pid=Api&P=0&h=180")] bg-cover bg-center bg-no-repeat text-black p-5 h-64 w-52 rounded-xl shadow-lg'>
+            
+            {/* Scrollable text area with HIDDEN scrollbar */}
+            <div className="overflow-y-auto mb-4 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">  
+              <h3 className="text-lg font-bold leading-tight break-words border-b border-black/20 pb-2">{elem.title}</h3>
+              <p className="mt-3 text-sm font-bold text-gray-900 break-words">{elem.details}</p>
+            </div>
 
-        <div>  
-          <h3 className='leading-5 text-lg items-center  font-bold break-all'>{elem.title}</h3>
-          <p className='mt-4  leading-tight font-medium text-gray-700 text-sm '>{elem.details}</p>
+            {/* Fixed button at the bottom */}
+            <button 
+              onClick={() => { deleteNote(idx) }} 
+              className="w-full shrink-0 cursor-pointer active:scale-95 bg-red-500 hover:bg-red-600 py-2 text-sm rounded font-bold text-white transition-all"
+            >
+              Delete 
+            </button>
+
           </div>
-          <button onClick={() => {
-            deleteNote(idx)
-          }} className='w-full   cursor-pointer active:scale-95 bg-red-500 py-1 text-xs rounded font-bold text-white'>Delete </button>
-        </div>
-      }
-      )}
-       
+        );
+      })}
      </div>
       </div>
 
